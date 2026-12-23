@@ -41,6 +41,15 @@ window.REPORTS = [
         "items": [
           "規劃 2026 桌遊年度回顧與歷年資料整合。",
           "整理資料庫重複紀錄與空號 ID。"
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "board-game-history",
+            "items": [
+              "規劃 2026 桌遊年度回顧與歷年資料整合。",
+              "整理資料庫重複紀錄與空號 ID。"
+            ]
+          }
         ]
       },
       {
@@ -56,6 +65,38 @@ window.REPORTS = [
           {
             "src": "media/2026-12-23/boardgame-review.webp",
             "caption": "歷年桌遊回顧｜12/08 開發畫面"
+          }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "board-game-history",
+            "items": [
+              "製作桌遊歷年總覽及年度回顧，修整 2023、2024 年重複資料。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/boardgame-review.webp",
+                "caption": "歷年桌遊回顧｜12/08 開發畫面"
+              }
+            ]
+          },
+          {
+            "projectId": "tennis-journal",
+            "items": [
+              "分析網球生涯並製作網頁，融入照片與關鍵事件。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/tennis-history.webp",
+                "caption": "網球生涯網站收錄的球場實景"
+              }
+            ]
+          },
+          {
+            "projectId": "shuowen-jietu",
+            "items": [
+              "接續《說文解圖》篇章開發。"
+            ]
           }
         ]
       },
@@ -80,6 +121,36 @@ window.REPORTS = [
             "src": "media/2026-12-23/smart-plug.webp",
             "caption": "智慧插座｜繼電器實作照片（12/09）"
           }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "webduino-socket",
+            "items": [
+              "探索 Webduino Smart 智慧插座的網頁控制、語音控制及整合中心。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/webduino-board.webp",
+                "caption": "智慧插座｜Webduino 開發板與實作測試（12/09）"
+              },
+              {
+                "src": "media/2026-12-23/smart-plug.webp",
+                "caption": "智慧插座｜繼電器實作照片（12/09）"
+              }
+            ]
+          },
+          {
+            "projectId": "shuowen-jietu",
+            "items": [
+              "《晏子使楚》古文圖像素材製作。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/yanzi.webp",
+                "caption": "《說文解圖・晏子使楚》｜12/09 古文圖像素材"
+              }
+            ]
+          }
         ]
       },
       {
@@ -89,6 +160,26 @@ window.REPORTS = [
         "items": [
           "規劃電玩部落格年度回顧網頁化。",
           "神奇杯杯專題：偵測飲水量、體積校正、TM1637 顯示、蜂鳴器提醒與開關。"
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "video-game-history",
+            "items": [
+              "規劃電玩部落格年度回顧網頁化。"
+            ]
+          },
+          {
+            "projectId": "magic-water-cup",
+            "items": [
+              "神奇杯杯專題：偵測飲水量、體積校正、TM1637 顯示、蜂鳴器提醒與開關。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/cup-sensor.webp",
+                "caption": "神奇杯杯｜紅外線感測模組實作照片"
+              }
+            ]
+          }
         ]
       },
       {
@@ -104,6 +195,26 @@ window.REPORTS = [
           {
             "src": "media/2026-12-23/travel-record.webp",
             "caption": "文服出遊 FUN 樂園｜12/15 後續名人堂介面"
+          }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "csc83-travel",
+            "items": [
+              "持續完善文服出遊 FUN 樂園，發展站長維護工具。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/travel-record.webp",
+                "caption": "文服出遊 FUN 樂園｜12/15 後續名人堂介面"
+              }
+            ]
+          },
+          {
+            "projectId": "sports-life",
+            "items": [
+              "開始以智慧手錶探索運動與生活紀錄。"
+            ]
           }
         ]
       },
@@ -129,6 +240,41 @@ window.REPORTS = [
             "src": "media/2026-12-23/mouse-snow.webp",
             "caption": "萬象豪傑傳｜鼠大俠・小雪無痕步（12/21 後續成果）"
           }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "wanxiang-heroes",
+            "items": [
+              "發展十二生肖武林《萬象豪傑傳》角色、二十四節氣武功及動態卡牌。",
+              "探索五行兵器、八卦防具、GIF 動畫與音效設計。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/tiger-card.webp",
+                "caption": "萬象豪傑傳｜猛虎硬爬山絕招卡（12/15）"
+              },
+              {
+                "src": "media/2026-12-23/mouse-thunder.webp",
+                "caption": "萬象豪傑傳｜鼠大俠・驚蟄春雷拳（12/21 後續成果）"
+              },
+              {
+                "src": "media/2026-12-23/mouse-snow.webp",
+                "caption": "萬象豪傑傳｜鼠大俠・小雪無痕步（12/21 後續成果）"
+              }
+            ]
+          },
+          {
+            "projectId": "video-game-history",
+            "items": [
+              "持續補齊電玩封面與網站版面。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/video-history.webp",
+                "caption": "電玩人生編年史｜2026 年時間軸封面測試"
+              }
+            ]
+          }
         ]
       },
       {
@@ -139,6 +285,33 @@ window.REPORTS = [
           "確立旺宏閱讀科學找樂子：以《詩情畫意》及《說文解圖》作為學習與創作流程。",
           "規劃親子文學閱讀日，讓學生將創作成果教給孩子。",
           "探索《薩爾達傳說：時之笛》。"
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "reading-science-2027",
+            "items": [
+              "確立旺宏閱讀科學找樂子：以《詩情畫意》及《說文解圖》作為學習與創作流程。",
+              "規劃親子文學閱讀日，讓學生將創作成果教給孩子。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/reading-literature.webp",
+                "caption": "閱讀計畫相關作品｜《晏子使楚》圖像化閱讀"
+              }
+            ]
+          },
+          {
+            "projectId": "ocarina-of-time",
+            "items": [
+              "探索《薩爾達傳說：時之笛》。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/zelda-checklist.webp",
+                "caption": "12/19 少年林克探索清單摘錄（歷史紀錄）"
+              }
+            ]
+          }
         ]
       },
       {
@@ -153,6 +326,21 @@ window.REPORTS = [
           {
             "src": "media/2026-12-23/education-service.webp",
             "caption": "青志獎｜科文交融服務成果圖表（12/21 整理）"
+          }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "youth-volunteer-award-115",
+            "items": [
+              "整理青志獎申請資料、服務照片排版及成果圖表。",
+              "將團隊成員資料轉換為申請所需 CSV。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/education-service.webp",
+                "caption": "青志獎｜科文交融服務成果圖表（12/21 整理）"
+              }
+            ]
           }
         ]
       },
@@ -169,6 +357,38 @@ window.REPORTS = [
           {
             "src": "media/2026-12-23/video-manager.webp",
             "caption": "電玩紀錄管理工具 V1.1.1｜第 606 款已導入（12/21）"
+          }
+        ],
+        "projectUpdates": [
+          {
+            "projectId": "video-game-history",
+            "items": [
+              "電玩紀錄新增第 606 款全破《影之刃零》。"
+            ]
+          },
+          {
+            "projectId": "video-game-manager",
+            "items": [
+              "管理工具升級至 V1.1.1，成功導入舊資料並新增第 606 款紀錄。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/video-manager.webp",
+                "caption": "電玩紀錄管理工具 V1.1.1｜第 606 款已導入（12/21）"
+              }
+            ]
+          },
+          {
+            "projectId": "csc83-travel",
+            "items": [
+              "文服站長維護工具發展至 V1.0.10。"
+            ]
+          },
+          {
+            "projectId": "webduino-socket",
+            "items": [
+              "成功讓多年未使用的 Webduino Smart 取得 Device ID 並控制三色燈。"
+            ]
           }
         ]
       },
@@ -205,7 +425,8 @@ window.REPORTS = [
             "label": "2026 電玩回顧",
             "url": "https://tanjchao.github.io/VIDEO_GAME_2026/"
           }
-        ]
+        ],
+        "projectId": "video-game-history"
       },
       {
         "category": "archive",
@@ -215,7 +436,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/video-manager.webp",
           "caption": "電玩紀錄管理工具 V1.1.1"
-        }
+        },
+        "projectId": "video-game-manager"
       },
       {
         "category": "archive",
@@ -239,7 +461,8 @@ window.REPORTS = [
             "label": "2026 桌遊回顧",
             "url": "https://tanjchao.github.io/BOARDgamedata/"
           }
-        ]
+        ],
+        "projectId": "board-game-history"
       },
       {
         "category": "archive",
@@ -255,7 +478,8 @@ window.REPORTS = [
             "label": "文服出遊 FUN 樂園（需瀏覽密碼）",
             "url": "https://tanjchao.github.io/CSC83_TRAVEL/"
           }
-        ]
+        ],
+        "projectId": "csc83-travel"
       },
       {
         "category": "archive",
@@ -271,7 +495,8 @@ window.REPORTS = [
             "label": "我的網球人生",
             "url": "https://tanjchao.github.io/Tennis/"
           }
-        ]
+        ],
+        "projectId": "tennis-journal"
       },
       {
         "category": "game",
@@ -299,7 +524,8 @@ window.REPORTS = [
             "label": "塞翁失馬",
             "url": "https://tanjchao.github.io/lost_horse/"
           }
-        ]
+        ],
+        "projectId": "shuowen-jietu"
       },
       {
         "category": "game",
@@ -315,7 +541,8 @@ window.REPORTS = [
             "label": "萬象豪傑傳・演武",
             "url": "https://tanjchao.github.io/12/"
           }
-        ]
+        ],
+        "projectId": "wanxiang-heroes"
       },
       {
         "category": "tech",
@@ -331,7 +558,8 @@ window.REPORTS = [
             "label": "智慧插座控制中心",
             "url": "https://tanjchao.github.io/WebduinoSocket/"
           }
-        ]
+        ],
+        "projectId": "webduino-socket"
       },
       {
         "category": "tech",
@@ -341,7 +569,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/cup-sensor.webp",
           "caption": "神奇杯杯｜紅外線感測模組實作照片"
-        }
+        },
+        "projectId": "magic-water-cup"
       },
       {
         "category": "service",
@@ -351,7 +580,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/education-service.webp",
           "caption": "青志獎｜科文交融服務成果圖表"
-        }
+        },
+        "projectId": "youth-volunteer-award-115"
       },
       {
         "category": "service",
@@ -361,7 +591,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/reading-literature.webp",
           "caption": "閱讀計畫相關作品｜《晏子使楚》圖像化閱讀"
-        }
+        },
+        "projectId": "reading-science-2027"
       },
       {
         "category": "sport",
@@ -371,7 +602,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/tennis-court.webp",
           "caption": "網球運動生活｜既有球場照片"
-        }
+        },
+        "projectId": "sports-life"
       },
       {
         "category": "leisure",
@@ -381,7 +613,8 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/zelda-checklist.webp",
           "caption": "12/19 少年林克探索清單摘錄（歷史紀錄）"
-        }
+        },
+        "projectId": "ocarina-of-time"
       }
     ],
     "insights": [

@@ -1,4 +1,4 @@
-# AI of tanj life｜我的 AI 共創紀年 V1.5
+# AI of tanj life｜我的 AI 共創紀年 V1.6
 
 靜態網站，無需安裝套件或設定金鑰。解壓縮後直接開啟 index.html 即可在電腦預覽，手機版亦會自動調整。
 
@@ -51,3 +51,6 @@ projects 可選填 `"links":[{"label":"專案網站","url":"https://example.com/
 
 ## 快速導覽（V1.5）
 頂部固定導覽可直接跳至週報檔案、共創時間軸、專案進度、這段時間的發現及下一階段。網址使用 section-* 錨點，歷史期別以 report 查詢參數保留；舊的 #YYYY-MM-DD 週報連結仍可讀取。導覽位置自動避開固定標頭，手機版會換行。
+
+## 專案完整歷程（V1.6）
+每個 projects 項目加入穩定且唯一的 `"projectId":"video-game-history"`，同一專案跨週報永遠重用相同 ID，即使名稱或版本更新也不改 ID。每個 timeline 事件可加入 `"projectUpdates":[{"projectId":"video-game-history","items":["與此專案直接相關的進度"],"images":[{"src":"media/YYYY-MM-DD/filename.webp","caption":"圖片說明"}]}]`。每個更新都只包含對應專案的內容；images 選填，使用已確認存在的適合公開之素材。不要將混合事件的全部文字或圖片硬套給每個專案。每張卡片可跨所有週報依時間查看該專案的時間節點、每期成果及原週報連結；「全部歷年專案」可找到沒有出現在本期的舊專案。只有實際收錄的資料才顯示，不推測未記錄的開始或完成日期。舊資料沒有 projectId 時，以已知同名 ID 或原名稱呈現期別摘要。
