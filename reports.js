@@ -191,7 +191,17 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/video-history.webp",
           "caption": "電玩人生編年史｜2026 年時間軸封面測試"
-        }
+        },
+        "links": [
+          {
+            "label": "歷年電玩回顧",
+            "url": "https://tanjchao.github.io/VIDEO_GAME_HISTORY/"
+          },
+          {
+            "label": "2026 電玩回顧",
+            "url": "https://tanjchao.github.io/VIDEO_GAME_2026/"
+          }
+        ]
       },
       {
         "category": "archive",
@@ -211,7 +221,17 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/boardgame-review.webp",
           "caption": "歷年桌遊回顧開發畫面"
-        }
+        },
+        "links": [
+          {
+            "label": "歷年桌遊回顧",
+            "url": "https://tanjchao.github.io/BOARDgamedata/review/"
+          },
+          {
+            "label": "2026 桌遊回顧",
+            "url": "https://tanjchao.github.io/BOARDgamedata/"
+          }
+        ]
       },
       {
         "category": "archive",
@@ -221,7 +241,13 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/travel-record.webp",
           "caption": "文服出遊 FUN 樂園名人堂介面"
-        }
+        },
+        "links": [
+          {
+            "label": "文服出遊 FUN 樂園（需瀏覽密碼）",
+            "url": "https://tanjchao.github.io/CSC83_TRAVEL/"
+          }
+        ]
       },
       {
         "category": "archive",
@@ -231,7 +257,13 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/tennis-history.webp",
           "caption": "網球生涯網站收錄的球場實景"
-        }
+        },
+        "links": [
+          {
+            "label": "我的網球人生",
+            "url": "https://tanjchao.github.io/Tennis/"
+          }
+        ]
       },
       {
         "category": "game",
@@ -241,7 +273,25 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/yanzi.webp",
           "caption": "《晏子使楚》古文圖像素材"
-        }
+        },
+        "links": [
+          {
+            "label": "進入三境書院",
+            "url": "https://tanjchao.github.io/Shuowen-Jietu/"
+          },
+          {
+            "label": "晏子使楚",
+            "url": "https://tanjchao.github.io/orange/"
+          },
+          {
+            "label": "汗不敢出",
+            "url": "https://tanjchao.github.io/shake/"
+          },
+          {
+            "label": "塞翁失馬",
+            "url": "https://tanjchao.github.io/lost_horse/"
+          }
+        ]
       },
       {
         "category": "game",
@@ -251,7 +301,13 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/tiger-card.webp",
           "caption": "萬象豪傑傳｜猛虎硬爬山卡牌"
-        }
+        },
+        "links": [
+          {
+            "label": "萬象豪傑傳・演武",
+            "url": "https://tanjchao.github.io/12/"
+          }
+        ]
       },
       {
         "category": "tech",
@@ -261,7 +317,13 @@ window.REPORTS = [
         "image": {
           "src": "media/2026-12-23/webduino-board.webp",
           "caption": "Webduino 開發板實作測試"
-        }
+        },
+        "links": [
+          {
+            "label": "智慧插座控制中心",
+            "url": "https://tanjchao.github.io/WebduinoSocket/"
+          }
+        ]
       },
       {
         "category": "tech",

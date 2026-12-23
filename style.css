@@ -141,3 +141,12 @@ footer a{color:#9dccf0}
 .project .project-top{margin-top:2px}
 @media(max-width:700px){.projects{gap:14px}.project-cover.event-gallery{margin-bottom:12px}}
 @media print{.project-cover .event-photo figcaption{color:#172b35}}
+
+/* V1.4 — direct project website links */
+.project-links{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:auto;padding-top:16px}
+.project-link{display:inline-flex;align-items:center;justify-content:space-between;gap:11px;min-height:42px;padding:9px 13px;border:1px solid #3c6385;border-radius:7px;background:#14283c;color:#bfe4ff;font-size:13px;font-weight:700;line-height:1.4;transition:background .15s,border-color .15s,box-shadow .15s;overflow-wrap:anywhere}
+.project-link.primary{flex:1 0 100%;background:linear-gradient(105deg,#1b4b76,#1b334d);border-color:#4c91c4;color:#eef8ff}
+.project-link:hover{background:#25537b;border-color:#8cd5ff;color:#fff;box-shadow:0 0 14px #3c9ce42c}
+.project-link-arrow{font-size:17px;font-weight:600;flex:none;color:#91cefa}
+@media(max-width:700px){.project-link{min-height:44px}}
+@media print{.project-link,.project-link.primary{background:white;border-color:#a1acb5;color:#245e8b}.project-link-arrow{color:#245e8b}}

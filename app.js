@@ -73,6 +73,21 @@ function openPhoto(item,button){
   if(!photoDialog.open)photoDialog.showModal();photoClose.focus();
 }
 
+// Optional public project destinations. Missing or invalid links are omitted.
+function projectLinks(items){
+  const wrap=el("div","project-links");
+  for(const item of Array.isArray(items)?items:[]){
+    if(!item||typeof item.label!=="string"||!item.label.trim()||typeof item.url!=="string")continue;
+    let url;try{url=new URL(item.url);}catch{continue;}
+    if(url.protocol!=="https:"||url.username||url.password)continue;
+    if([...wrap.children].some(a=>a.href===url.href))continue;
+    const a=el("a","project-link"+(!wrap.children.length?" primary":""));a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";
+    append(a,el("span","project-link-label",item.label),el("span","project-link-arrow","↗"));
+    a.setAttribute("aria-label",item.label+"（在新分頁開啟）");
+    wrap.append(a);
+  }
+  return wrap.children.length?wrap:null;
+}
 function renderFiltered(){
   const events=(selected.timeline||[]).filter(x=>filter==="all"||x.category===filter);
   const projects=(selected.projects||[]).filter(x=>filter==="all"||x.category===filter);
@@ -85,7 +100,9 @@ function renderFiltered(){
   replace("projects",projects.length?projects.map(p=>{
     const status=el("span","status"+(/^已/.test(p.status)?" done":/準備|待/.test(p.status)?" plan":""),p.status);
     const cover=gallery(p.image?[p.image]:[]);cover.classList.add("project-cover");
-    return append(el("div","project"),cover,append(el("div","project-top"),categoryTag(p.category),status),el("h3","",p.name),el("p","",p.detail));
+    const card=append(el("div","project"),cover,append(el("div","project-top"),categoryTag(p.category),status),el("h3","",p.name),el("p","",p.detail));
+    const links=projectLinks(p.links);if(links)card.append(links);
+    return card;
   }):[el("p","empty","這個主題本期沒有專案進度。")]);
 }
 function renderReport(){
