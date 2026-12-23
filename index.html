@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI of tanj life｜我的 AI 共創紀年</title>
+<meta name="description" content="記錄與 AI 一起完成的專案、學習、創作與生活探索。">
+<link rel="stylesheet" href="style.css">
+<script src="reports.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="shell nav"><a href="#" class="brand"><span class="logo">AI</span><span>AI of tanj life</span></a><a href="#archive" class="nav-link">週報檔案</a></div>
+</header>
+<main class="shell">
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">TANJ × AI · CO-CREATION JOURNAL</p><h1>與 AI 共創的<br><em>人生紀年。</em></h1><p class="hero-description">記錄每一次探索、每一個專案，以及那些從想法走向實現的時刻。</p><a class="hero-link" href="#report">閱讀最新回顧 <span>↓</span></a></div>
+    <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span><div class="art-core">tanj<span>× AI</span></div><span class="art-caption">IDEAS / ACTION / MEMORY</span></div>
+  </section>
+  <section id="archive" class="archive" aria-label="週報檔案">
+    <div class="section-head"><div><p class="eyebrow">THE ARCHIVE</p><h2>週報檔案</h2></div><p id="archive-count" class="muted"></p></div>
+    <div class="controls"><label>年份<select id="year"></select></label><label class="search-label">搜尋週報<input id="search" type="search" placeholder="專案、關鍵字…"></label></div>
+    <div id="issues" class="issues"></div>
+  </section>
+  <article id="report" aria-live="polite">
+    <div class="report-heading"><div id="report-meta" class="eyebrow"></div><h2 id="report-title"></h2><p id="report-summary" class="lead"></p><p class="muted" id="report-coverage"></p></div>
+    <section id="highlights" class="metrics" aria-label="成果摘要"></section>
+    <section class="section"><div class="section-head"><div><p class="eyebrow">01 / TIMELINE</p><h2>共創時間軸</h2></div></div>
+      <div id="filters" class="filters" aria-label="主題篩選"></div><p id="filter-info" class="muted filter-info"></p><div id="timeline" class="timeline"></div>
+    </section>
+    <section class="section"><div class="section-head"><div><p class="eyebrow">02 / PROJECTS</p><h2>專案進度</h2></div><p class="muted">以已知階段成果分類</p></div><div id="projects" class="projects"></div></section>
+    <section class="section"><div class="section-head"><div><p class="eyebrow">03 / REFLECTION</p><h2>這段時間的發現</h2></div></div><div id="insights" class="insights"></div></section>
+    <section class="next section"><div class="section-head"><div><p class="eyebrow">04 / NEXT STEPS</p><h2>下一階段</h2></div></div><ul id="next"></ul></section>
+  </article>
+  <footer><span>AI of tanj life</span><span id="footer-date"></span><a href="#archive">返回週報檔案 ↑</a></footer>
+</main>
+<noscript>請啟用 JavaScript 以瀏覽週報。</noscript>
+</body></html>

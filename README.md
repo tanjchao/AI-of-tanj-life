@@ -1,0 +1,41 @@
+# AI of tanj life｜我的 AI 共創紀年 V1.0
+
+靜態網站，無需安裝套件或設定金鑰。解壓縮後直接開啟 index.html 即可在電腦預覽，手機版亦會自動調整。
+
+## GitHub Pages 部署
+1. 在 GitHub 建立 repository，例如 `AI-of-tanj-life`。
+2. 解壓縮 ZIP，把 index.html、style.css、app.js、reports.js、README.md 一起上傳至 repository 根目錄（不是額外的子資料夾）。
+3. 進入 repository 的 Settings → Pages → Build and deployment。
+4. Source 選 Deploy from a branch；Branch 選 main、/(root)，Save。
+5. 等候 GitHub Pages 建置完成，開啟 Pages 顯示的網站網址。
+6. 將 repository 的完整網址告知 AI，以便確認每週更新的目標及寫入權限。
+
+## 每週更新方式
+每週只需更新 reports.js。此檔是 JavaScript 陣列，包含所有歷年週報；新增一個物件，保留舊的物件。頁面自動依 end 日期排列、新增年份、檢索全文、顯示最新一期。不要將舊週報覆蓋掉。
+
+每期物件範例（日期、標題與內容請依實際紀錄替換；勿發布示範資料）：
+
+```js
+{
+  "id":"2026-12-27",
+  "kind":"每週回顧",
+  "start":"2026-12-24",
+  "end":"2026-12-27",
+  "title":"本週回顧標題",
+  "summary":"本週主軸",
+  "coverage":"資料涵蓋範圍與限制",
+  "highlights":[{"value":"1","unit":"項","label":"可核實的成果","detail":"說明"}],
+  "timeline":[{"date":"12/24","category":"archive","title":"事件","items":["內容"]}],
+  "projects":[{"category":"archive","name":"名稱","status":"進行中","detail":"進度"}],
+  "insights":[{"title":"觀察","text":"說明"}],
+  "next":["下一步"]
+}
+```
+
+category 可用：archive（人生數位化）、game（原創教育遊戲）、tech（科技實作）、service（教育服務）、sport（運動生活）、leisure（休閒探索）。
+id 必須唯一，建議使用日期 YYYY-MM-DD。首次為 2026/12/01—12/23 創刊特輯，下一期建議從 12/24 開始，避免時間重疊。其後每期接續上期截止日的次日。
+
+## 更新注意事項
+- GitHub Pages 可能公開。請勿將私人健康數值、家庭細節、個人識別資料、學生名單、密碼、API 金鑰或裝置識別碼放進公開週報。
+- 依據取得的歷史對話整理；不確定的日期、進度與成果應清楚標記，不要捏造。
+- 未能取得 GitHub 寫入權限時，可提供更新後 reports.js 供站長手動覆蓋上傳。
