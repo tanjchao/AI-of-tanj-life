@@ -194,6 +194,10 @@ window.REPORTS = [
         },
         "links": [
           {
+            "label": "電玩全破人生編年史（1988–2026）",
+            "url": "https://codepen.io/tanj-Chao/full/ByzObKw"
+          },
+          {
             "label": "歷年電玩回顧",
             "url": "https://tanjchao.github.io/VIDEO_GAME_HISTORY/"
           },
@@ -223,6 +227,10 @@ window.REPORTS = [
           "caption": "歷年桌遊回顧開發畫面"
         },
         "links": [
+          {
+            "label": "桌遊 FUN 樂園",
+            "url": "https://codepen.io/tanj-Chao/full/bNBOEeW"
+          },
           {
             "label": "歷年桌遊回顧",
             "url": "https://tanjchao.github.io/BOARDgamedata/review/"
