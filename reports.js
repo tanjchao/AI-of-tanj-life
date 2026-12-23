@@ -188,12 +188,25 @@ window.REPORTS = [
         "title": "文服第 35 次出遊｜鳳凰-森之鳴（南投鹿谷）",
         "items": [
           "參與文服第 35 次出遊「鳳凰-森之鳴」，地點為南投鹿谷。",
-          "活動紀錄與後續文服出遊 FUN 樂園維護相互連結，保留友情與旅行回憶。"
+          "活動紀錄與後續文服出遊 FUN 樂園維護相互連結，保留友情與旅行回憶。",
+          "原始遊記記錄夜間觀星、欣賞流星及桌遊測試；收錄本次出遊的星空、夜景與次日山景實照。"
         ],
         "images": [
           {
-            "src": "media/2026-12-23/travel-record.webp",
-            "caption": "文服出遊 FUN 樂園名人堂介面（網站相關紀錄，非本次出遊照片）"
+            "src": "media/2026-12-23/travel35-starry-sky.webp",
+            "caption": "12/12 文服第 35 次出遊｜夜間觀星（原始照片）"
+          },
+          {
+            "src": "media/2026-12-23/travel35-night-view.webp",
+            "caption": "12/12 文服第 35 次出遊｜山間夜景（原始照片）"
+          },
+          {
+            "src": "media/2026-12-23/travel35-morning-view.webp",
+            "caption": "12/13 文服第 35 次出遊｜清晨山景（原始照片）"
+          },
+          {
+            "src": "media/2026-12-23/travel35-tree.webp",
+            "caption": "12/13 文服第 35 次出遊｜山林景色（原始照片）"
           }
         ],
         "projectUpdates": [
@@ -201,12 +214,25 @@ window.REPORTS = [
             "projectId": "csc83-travel",
             "items": [
               "參與文服第 35 次出遊「鳳凰-森之鳴」，地點為南投鹿谷。",
-              "活動紀錄與後續文服出遊 FUN 樂園維護相互連結，保留友情與旅行回憶。"
+              "活動紀錄與後續文服出遊 FUN 樂園維護相互連結，保留友情與旅行回憶。",
+              "原始遊記記錄夜間觀星、欣賞流星及桌遊測試；收錄本次出遊的星空、夜景與次日山景實照。"
             ],
             "images": [
               {
-                "src": "media/2026-12-23/travel-record.webp",
-                "caption": "文服出遊 FUN 樂園名人堂介面（網站相關紀錄，非本次出遊照片）"
+                "src": "media/2026-12-23/travel35-starry-sky.webp",
+                "caption": "12/12 文服第 35 次出遊｜夜間觀星（原始照片）"
+              },
+              {
+                "src": "media/2026-12-23/travel35-night-view.webp",
+                "caption": "12/12 文服第 35 次出遊｜山間夜景（原始照片）"
+              },
+              {
+                "src": "media/2026-12-23/travel35-morning-view.webp",
+                "caption": "12/13 文服第 35 次出遊｜清晨山景（原始照片）"
+              },
+              {
+                "src": "media/2026-12-23/travel35-tree.webp",
+                "caption": "12/13 文服第 35 次出遊｜山林景色（原始照片）"
               }
             ]
           }
@@ -310,8 +336,8 @@ window.REPORTS = [
         ],
         "images": [
           {
-            "src": "media/2026-12-23/tennis-court.webp",
-            "caption": "網球運動生活｜既有球場照片，非本日紀錄"
+            "src": "media/2026-12-23/garmin-1215-watch.webp",
+            "caption": "12/15 Garmin Venu 3｜網球模式實際配戴照片"
           }
         ],
         "projectUpdates": [
@@ -323,8 +349,8 @@ window.REPORTS = [
             ],
             "images": [
               {
-                "src": "media/2026-12-23/tennis-court.webp",
-                "caption": "網球運動生活｜既有球場照片，非本日紀錄"
+                "src": "media/2026-12-23/garmin-1215-watch.webp",
+                "caption": "12/15 Garmin Venu 3｜網球模式實際配戴照片"
               }
             ]
           }
@@ -337,7 +363,8 @@ window.REPORTS = [
         "items": [
           "17:31（43 分 55 秒）、18:21（21 分 31 秒），兩段共 1 小時 5 分 26 秒。",
           "Garmin 估計平均心率約 146 bpm、消耗 879 kcal、建議恢復時間 92 小時；首段最高心率約 164 bpm。",
-          "記錄客觀運動量與主觀難度（首段約 3/10），作為後續比較基準。"
+          "記錄客觀運動量與主觀難度（首段約 3/10），作為後續比較基準。",
+          "當日 Garmin 每日心率圖顯示最高 160 bpm；與活動分段統計屬不同顯示口徑。"
         ],
         "projectUpdates": [
           {
@@ -345,8 +372,21 @@ window.REPORTS = [
             "items": [
               "17:31（43 分 55 秒）、18:21（21 分 31 秒），兩段共 1 小時 5 分 26 秒。",
               "Garmin 估計平均心率約 146 bpm、消耗 879 kcal、建議恢復時間 92 小時；首段最高心率約 164 bpm。",
-              "記錄客觀運動量與主觀難度（首段約 3/10），作為後續比較基準。"
+              "記錄客觀運動量與主觀難度（首段約 3/10），作為後續比較基準。",
+              "當日 Garmin 每日心率圖顯示最高 160 bpm；與活動分段統計屬不同顯示口徑。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/garmin-1216-heart.webp",
+                "caption": "12/16 Garmin｜每日心率曲線及兩段網球活動"
+              }
             ]
+          }
+        ],
+        "images": [
+          {
+            "src": "media/2026-12-23/garmin-1216-heart.webp",
+            "caption": "12/16 Garmin｜每日心率曲線及兩段網球活動"
           }
         ]
       },
@@ -357,7 +397,8 @@ window.REPORTS = [
         "items": [
           "17:23（12 分 42 秒）、18:52（27 分 05 秒），已記錄共 39 分 47 秒；另有一場未記錄。",
           "Garmin 估計平均心率約 140 bpm、消耗 509 kcal、建議恢復時間 96 小時；Body Battery 7。",
-          "與 AI 比較不同場次的運動量及手錶恢復估計，保留缺漏說明，不將未記錄場次計入統計。"
+          "與 AI 比較不同場次的運動量及手錶恢復估計，保留缺漏說明，不將未記錄場次計入統計。",
+          "當日 Garmin 每日心率圖顯示最高 155 bpm，圖中列出兩次已記錄的網球活動。"
         ],
         "projectUpdates": [
           {
@@ -365,8 +406,21 @@ window.REPORTS = [
             "items": [
               "17:23（12 分 42 秒）、18:52（27 分 05 秒），已記錄共 39 分 47 秒；另有一場未記錄。",
               "Garmin 估計平均心率約 140 bpm、消耗 509 kcal、建議恢復時間 96 小時；Body Battery 7。",
-              "與 AI 比較不同場次的運動量及手錶恢復估計，保留缺漏說明，不將未記錄場次計入統計。"
+              "與 AI 比較不同場次的運動量及手錶恢復估計，保留缺漏說明，不將未記錄場次計入統計。",
+              "當日 Garmin 每日心率圖顯示最高 155 bpm，圖中列出兩次已記錄的網球活動。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/garmin-1218-heart.webp",
+                "caption": "12/18 Garmin｜每日心率曲線及兩段已記錄網球活動"
+              }
             ]
+          }
+        ],
+        "images": [
+          {
+            "src": "media/2026-12-23/garmin-1218-heart.webp",
+            "caption": "12/18 Garmin｜每日心率曲線及兩段已記錄網球活動"
           }
         ]
       },
@@ -516,7 +570,27 @@ window.REPORTS = [
               "17:36（8 分 42 秒）、18:15（51 分 44 秒），共 1 小時 26 秒、2.38 公里。",
               "Garmin 估計平均心率約 138 bpm、最高約 172 bpm、消耗 768 kcal、建議恢復時間 92 小時。",
               "延續跨場次比較運動時間、心率與恢復指標；這些為穿戴裝置估計值，並非醫療診斷。"
+            ],
+            "images": [
+              {
+                "src": "media/2026-12-23/garmin-1221-session1.webp",
+                "caption": "12/21 17:36 Garmin｜第一段網球活動數據"
+              },
+              {
+                "src": "media/2026-12-23/garmin-1221-session2.webp",
+                "caption": "12/21 18:15 Garmin｜第二段網球活動數據"
+              }
             ]
+          }
+        ],
+        "images": [
+          {
+            "src": "media/2026-12-23/garmin-1221-session1.webp",
+            "caption": "12/21 17:36 Garmin｜第一段網球活動數據"
+          },
+          {
+            "src": "media/2026-12-23/garmin-1221-session2.webp",
+            "caption": "12/21 18:15 Garmin｜第二段網球活動數據"
           }
         ]
       },
@@ -728,8 +802,8 @@ window.REPORTS = [
         "status": "長期追蹤",
         "detail": "12/15 起有 Garmin Venu 3 配戴紀錄；12/16、12/18、12/21 網球活動及運動心率、消耗、恢復估計與 Body Battery 的持續比較。",
         "image": {
-          "src": "media/2026-12-23/tennis-court.webp",
-          "caption": "網球運動生活｜既有球場照片"
+          "src": "media/2026-12-23/garmin-1215-watch.webp",
+          "caption": "12/15 Garmin Venu 3｜網球模式實際配戴照片"
         },
         "projectId": "sports-life"
       },
