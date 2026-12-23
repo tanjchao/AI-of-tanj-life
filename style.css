@@ -109,3 +109,24 @@ footer a{color:#9dccf0}
   .status{background:white!important;color:#172b35!important}
 }
 
+
+
+/* V1.2 — project image galleries */
+.event-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px;align-items:start}
+.event-gallery.gallery-1{grid-template-columns:minmax(0,1fr);max-width:680px}
+.event-gallery.gallery-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.event-photo{margin:0;min-width:0}
+.event-photo-button{display:block;width:100%;padding:0;position:relative;overflow:hidden;cursor:zoom-in;border:1px solid #3c6180;border-radius:10px;color:#f1f9ff;background:#0b1521;transition:border-color .15s,box-shadow .15s}
+.event-photo-button:hover{border-color:#70caff;box-shadow:0 0 14px #429ce63a}
+.event-photo img{display:block;width:100%;height:clamp(150px,25vw,240px);object-fit:contain;background:#0c1523}
+.gallery-1 .event-photo img{height:auto;max-height:360px}
+.photo-zoom{position:absolute;right:8px;bottom:8px;display:grid;place-items:center;width:27px;height:27px;border:1px solid #4278a3;background:#091824db;border-radius:50%;font-size:15px;color:#d4eeff}
+.event-photo figcaption{font-size:12px;line-height:1.55;color:#abbed0;padding:7px 2px 0}
+.photo-dialog{box-sizing:border-box;max-width:min(1000px,95vw);max-height:95vh;overflow:auto;background:#111e2c;color:#eef6ff;border:1px solid #3b6c91;border-radius:14px;padding:16px;box-shadow:0 25px 100px #000b;text-align:center}
+.photo-dialog::backdrop{background:#040911ef}
+.photo-close{display:block;margin:0 0 12px auto;background:#1c3851;color:#e8f5ff;border:1px solid #4a7aa0;border-radius:6px;padding:6px 12px;cursor:pointer}
+.photo-full{display:block;max-width:100%;max-height:75vh;object-fit:contain;margin:auto}
+.photo-caption{font-size:14px;color:#c4d6e7;margin:12px 0 0}
+@media(max-width:700px){.event-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.event-gallery.gallery-1{grid-template-columns:1fr}.event-photo img{height:clamp(120px,38vw,200px)}.gallery-1 .event-photo img{height:auto;max-height:300px}.event-photo figcaption{font-size:11px}.photo-dialog{padding:10px}}
+@media(max-width:390px){.event-gallery,.event-gallery.gallery-2{grid-template-columns:1fr}.event-photo img{height:auto;max-height:300px}}
+@media print{.photo-dialog,.photo-zoom{display:none!important}.event-gallery{break-inside:avoid}.event-photo figcaption{color:#172b35}}

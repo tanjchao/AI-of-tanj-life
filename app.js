@@ -41,6 +41,38 @@ function renderFilters(){
     b.addEventListener("click",()=>{filter=key;renderFilters();renderFiltered();});return b;
   });replace("filters",buttons);
 }
+
+function gallery(items){
+  const valid=(Array.isArray(items)?items:[]).filter(i=>i&&typeof i.src==="string"&&new RegExp("^media/[a-zA-Z0-9/_-]+[.](webp|png|jpe?g|gif)$","i").test(i.src)&&!i.src.includes(".."));
+  const wrap=el("div","event-gallery");
+  if(!valid.length){wrap.hidden=true;return wrap;}
+  wrap.classList.add("gallery-"+Math.min(valid.length,3));
+  valid.forEach(item=>{
+    const fig=el("figure","event-photo");
+    const b=el("button","event-photo-button");b.type="button";
+    b.setAttribute("aria-label","放大圖片："+(item.caption||"專案紀錄"));
+    const img=el("img");img.src=item.src;img.alt=item.caption||"專案紀錄";img.loading="lazy";img.decoding="async";
+    img.addEventListener("error",()=>{fig.hidden=true;if(![...wrap.children].some(c=>!c.hidden))wrap.hidden=true;});
+    b.append(img,el("span","photo-zoom","＋"));
+    b.addEventListener("click",()=>openPhoto(item,b));
+    append(fig,b,el("figcaption","",item.caption||"專案紀錄"));wrap.append(fig);
+  });
+  return wrap;
+}
+let photoReturn=null;
+const photoDialog=el("dialog","photo-dialog");
+const photoClose=el("button","photo-close","✕ 關閉");photoClose.type="button";
+const photoImage=el("img","photo-full");
+const photoCaption=el("p","photo-caption");photoDialog.setAttribute("aria-label","放大查看專案圖片");
+append(photoDialog,photoClose,photoImage,photoCaption);document.body.append(photoDialog);
+photoClose.addEventListener("click",()=>photoDialog.close());
+photoDialog.addEventListener("click",e=>{if(e.target===photoDialog)photoDialog.close();});
+photoDialog.addEventListener("close",()=>{if(photoReturn&&photoReturn.isConnected)photoReturn.focus();photoReturn=null;});
+function openPhoto(item,button){
+  photoReturn=button;photoImage.src=item.src;photoImage.alt=item.caption||"專案紀錄";photoCaption.textContent=item.caption||"";
+  if(!photoDialog.open)photoDialog.showModal();photoClose.focus();
+}
+
 function renderFiltered(){
   const events=(selected.timeline||[]).filter(x=>filter==="all"||x.category===filter);
   const projects=(selected.projects||[]).filter(x=>filter==="all"||x.category===filter);
@@ -48,7 +80,7 @@ function renderFiltered(){
   replace("timeline",events.length?events.map(x=>{
     const event=el("div","event");event.style.setProperty("--event-color",cat(x.category)[1]);
     const list=append(el("ul"),...(x.items||[]).map(t=>el("li","",t)));
-    return append(event,el("div","event-date",x.date),append(el("div","event-content"),categoryTag(x.category),el("h3","",x.title),list));
+    return append(event,el("div","event-date",x.date),append(el("div","event-content"),categoryTag(x.category),el("h3","",x.title),list,gallery(x.images)));
   }):[el("p","empty","這個主題本期沒有時間軸紀錄。")]);
   replace("projects",projects.length?projects.map(p=>{
     const status=el("span","status"+(/^已/.test(p.status)?" done":/準備|待/.test(p.status)?" plan":""),p.status);
