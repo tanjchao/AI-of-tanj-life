@@ -4,12 +4,21 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI of tanj life｜我的 AI 共創紀年</title>
 <meta name="description" content="記錄與 AI 一起完成的專案、學習、創作與生活探索。">
-<link rel="stylesheet" href="style.css?v=1.4">
-<script src="reports.js?v=1.4.1" defer></script><script src="app.js?v=1.4" defer></script>
+<link rel="stylesheet" href="style.css?v=1.5">
+<script src="reports.js?v=1.4.1" defer></script><script src="app.js?v=1.5" defer></script>
 </head>
 <body>
 <header class="top">
-  <div class="shell nav"><a href="#" class="brand"><span class="logo">AI</span><span>AI of tanj life</span></a><a href="#archive" class="nav-link">週報檔案</a></div>
+  <div class="shell nav">
+    <a href="#" class="brand" aria-label="AI of tanj life，回到頁首"><span class="logo">AI</span><span>AI of tanj life</span></a>
+    <nav class="quick-nav" aria-label="快速導覽">
+      <a class="quick-link" href="#section-timeline">共創時間軸</a>
+      <a class="quick-link" href="#section-projects">專案進度</a>
+      <a class="quick-link" href="#section-insights">這段時間的發現</a>
+      <a class="quick-link" href="#section-next">下一階段</a>
+    </nav>
+    <a href="#archive" class="nav-link archive-link">週報檔案</a>
+  </div>
 </header>
 <main class="shell">
   <section class="hero">
@@ -24,12 +33,12 @@
   <article id="report" aria-live="polite">
     <div class="report-heading"><div id="report-meta" class="eyebrow"></div><h2 id="report-title"></h2><p id="report-summary" class="lead"></p><p class="muted" id="report-coverage"></p></div>
     <section id="highlights" class="metrics" aria-label="成果摘要"></section>
-    <section class="section"><div class="section-head"><div><p class="eyebrow">01 / TIMELINE</p><h2>共創時間軸</h2></div></div>
+    <section id="section-timeline" class="section"><div class="section-head"><div><p class="eyebrow">01 / TIMELINE</p><h2>共創時間軸</h2></div></div>
       <div id="filters" class="filters" aria-label="主題篩選"></div><p id="filter-info" class="muted filter-info"></p><div id="timeline" class="timeline"></div>
     </section>
-    <section class="section"><div class="section-head"><div><p class="eyebrow">02 / PROJECTS</p><h2>專案進度</h2></div><p class="muted">以已知階段成果分類</p></div><div id="projects" class="projects"></div></section>
-    <section class="section"><div class="section-head"><div><p class="eyebrow">03 / REFLECTION</p><h2>這段時間的發現</h2></div></div><div id="insights" class="insights"></div></section>
-    <section class="next section"><div class="section-head"><div><p class="eyebrow">04 / NEXT STEPS</p><h2>下一階段</h2></div></div><ul id="next"></ul></section>
+    <section id="section-projects" class="section"><div class="section-head"><div><p class="eyebrow">02 / PROJECTS</p><h2>專案進度</h2></div><p class="muted">以已知階段成果分類</p></div><div id="projects" class="projects"></div></section>
+    <section id="section-insights" class="section"><div class="section-head"><div><p class="eyebrow">03 / REFLECTION</p><h2>這段時間的發現</h2></div></div><div id="insights" class="insights"></div></section>
+    <section id="section-next" class="next section"><div class="section-head"><div><p class="eyebrow">04 / NEXT STEPS</p><h2>下一階段</h2></div></div><ul id="next"></ul></section>
   </article>
   <footer><span>AI of tanj life</span><span id="footer-date"></span><a href="#archive">返回週報檔案 ↑</a></footer>
 </main>

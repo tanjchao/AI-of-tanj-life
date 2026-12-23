@@ -150,3 +150,18 @@ footer a{color:#9dccf0}
 .project-link-arrow{font-size:17px;font-weight:600;flex:none;color:#91cefa}
 @media(max-width:700px){.project-link{min-height:44px}}
 @media print{.project-link,.project-link.primary{background:white;border-color:#a1acb5;color:#245e8b}.project-link-arrow{color:#245e8b}}
+
+/* V1.5 — sticky quick section navigation */
+:root{--top-height:64px}
+html{scroll-padding-top:calc(var(--top-height) + 14px)}
+.nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;height:auto;min-height:64px;align-items:center}
+.nav .brand{white-space:nowrap}
+.quick-nav{display:flex;justify-content:center;align-items:center;gap:6px;margin:0;min-width:0}
+.quick-link,.archive-link{display:flex;align-items:center;justify-content:center;min-height:40px;white-space:nowrap;border:1px solid transparent;border-radius:7px;padding:8px 11px;font-size:14px;font-weight:700;color:#b6d5ed;line-height:1.3;transition:background .15s,border-color .15s,color .15s}
+.quick-link:hover,.archive-link:hover{background:#182d45;color:#f0f9ff;border-color:#35567a}
+.quick-link[aria-current="location"],.archive-link[aria-current="location"]{color:#eff9ff;background:linear-gradient(120deg,#244b70,#182d46);border-color:#509bd1;box-shadow:inset 0 -2px #5dc7ff,0 3px 10px #02070d4d}
+.quick-link[hidden],.archive-link[hidden]{display:none!important}
+@media(max-width:900px){.nav{grid-template-columns:1fr auto;grid-template-areas:"brand archive" "quick quick";gap:4px 12px;padding-block:7px 9px}.brand{grid-area:brand}.archive-link{grid-area:archive;min-height:36px;padding:6px 9px}.quick-nav{grid-area:quick;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.quick-link{background:#121f30;border-color:#2a4058;min-height:42px;padding:7px 5px;font-size:13px}}
+@media(max-width:520px){.quick-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.quick-link{min-height:40px;font-size:13px}.nav .logo{width:30px;height:30px}.nav .brand{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quick-link,.archive-link{transition:none}}
+@media print{html{scroll-padding-top:0}.top{display:none!important}}

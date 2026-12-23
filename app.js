@@ -12,7 +12,18 @@ const replace = (id,items)=>$(id).replaceChildren(...items);
 const date = str => str.replaceAll("-",".");
 const range = r => date(r.start)+" — "+date(r.end);
 const cat = key => categories[key] || ["其他","#687a83"];
-let selected = reports.find(r=>r.id===decodeURIComponent(location.hash.slice(1))) || reports[0];
+// Preserve the selected issue independently from section navigation anchors.
+const initialUrl=new URL(location.href);
+let legacyId="";try{legacyId=decodeURIComponent(initialUrl.hash.slice(1));}catch{}
+let selected = reports.find(r=>r.id===(initialUrl.searchParams.get("report")||legacyId)) || reports[0];
+function syncIssueUrl(section,pin=true){
+  const url=new URL(location.href);
+  if(selected&&pin)url.searchParams.set("report",selected.id);
+  else url.searchParams.delete("report");
+  if(section!==undefined)url.hash=section;
+  history.replaceState(null,"",url.href);
+}
+if(reports.some(r=>r.id===legacyId))syncIssueUrl("report");
 let filter = "all";
 const years = [...new Set(reports.map(r=>r.end.slice(0,4)))];
 $("year").append(new Option("全部年份","all"),...years.map(y=>new Option(y,y)));
@@ -25,7 +36,7 @@ function renderArchive(){
   const cards=matching.map(r=>{
     const b=el("button","issue"+(r===selected?" active":""));b.type="button";b.setAttribute("aria-pressed",String(r===selected));
     append(b,el("small","kind",r.kind||"每週回顧"),el("strong","",r.title),el("small","",range(r)));
-    b.addEventListener("click",()=>{selected=r;filter="all";renderArchive();renderReport();history.replaceState(null,"","#"+encodeURIComponent(r.id));$("report").scrollIntoView({block:"start"});});
+    b.addEventListener("click",()=>{selected=r;filter="all";renderArchive();renderReport();syncIssueUrl("report");$("report").scrollIntoView({block:"start"});});
     return b;
   });
   replace("issues",cards.length?cards:[el("div","empty","沒有符合的週報，請調整搜尋條件。")]);
@@ -106,7 +117,7 @@ function renderFiltered(){
   }):[el("p","empty","這個主題本期沒有專案進度。")]);
 }
 function renderReport(){
-  if(!selected){$("report").hidden=true;return;}
+  if(!selected){$("report").hidden=true;refreshQuickNav();return;}
   $("report").hidden=false;
   $("report-meta").textContent=(selected.kind||"每週回顧")+"  /  "+range(selected);
   $("report-title").textContent=selected.title;$("report-summary").textContent=selected.summary;
@@ -118,9 +129,43 @@ function renderReport(){
   $("insights").closest("section").hidden=!(selected.insights||[]).length;
   replace("next",(selected.next||[]).map(n=>el("li","",n)));$("next").closest("section").hidden=!(selected.next||[]).length;
   $("footer-date").textContent="檔案更新至 "+date(reports[0].end);
+  refreshQuickNav();
 }
+// Sticky navigation: measure the actual header so sections never sit underneath it.
+const quickLinks=[...document.querySelectorAll(".quick-nav a,.archive-link")];
+let navFrame=0;
+function measureHeader(){
+  document.documentElement.style.setProperty("--top-height",Math.ceil(document.querySelector(".top").getBoundingClientRect().height)+"px");
+  queueNavUpdate();
+}
+function refreshQuickNav(){
+  for(const a of quickLinks){
+    const target=$(a.hash.slice(1));
+    a.hidden=!target||target.hidden||(a.classList.contains("quick-link")&&!selected);
+  }
+  measureHeader();
+}
+function updateQuickNav(){
+  navFrame=0;
+  const line=document.querySelector(".top").getBoundingClientRect().bottom+Math.min(100,innerHeight*.14);
+  let active=null;
+  for(const a of [...quickLinks].sort((x,y)=>$(x.hash.slice(1)).getBoundingClientRect().top-$(y.hash.slice(1)).getBoundingClientRect().top)){
+    if(!a.hidden&&$(a.hash.slice(1)).getBoundingClientRect().top<=line)active=a;
+  }
+  const bottom=window.scrollY+innerHeight>=document.documentElement.scrollHeight-3;
+  if(bottom&&!$("section-next").hidden&&selected)active=quickLinks.find(a=>a.hash==="#section-next")||active;
+  for(const a of quickLinks){
+    if(a===active)a.setAttribute("aria-current","location");
+    else a.removeAttribute("aria-current");
+  }
+}
+function queueNavUpdate(){if(!navFrame)navFrame=requestAnimationFrame(updateQuickNav);}
+window.addEventListener("scroll",queueNavUpdate,{passive:true});
+window.addEventListener("resize",measureHeader,{passive:true});
+if("ResizeObserver" in window)new ResizeObserver(measureHeader).observe(document.querySelector(".top"));
 renderArchive();renderReport();
+if(location.hash&&$(location.hash.slice(1)))requestAnimationFrame(()=>$(location.hash.slice(1))?.scrollIntoView({block:"start",behavior:"instant"}));
 document.querySelector(".hero-link").addEventListener("click",()=>{
   if(!reports.length)return;
-  selected=reports[0];filter="all";$("year").value="all";$("search").value="";renderArchive();renderReport();
+  selected=reports[0];filter="all";$("year").value="all";$("search").value="";renderArchive();renderReport();syncIssueUrl(undefined,false);
 });
