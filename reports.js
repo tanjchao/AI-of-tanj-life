@@ -187,79 +187,131 @@ window.REPORTS = [
         "category": "archive",
         "name": "電玩人生編年史",
         "status": "已完成階段成果",
-        "detail": "1988—2026 時間軸封面補齊、2007—2026 部落格年度回顧及 Steam 年度回顧整合；第 606 款全破加入。"
+        "detail": "1988—2026 時間軸封面補齊、2007—2026 部落格年度回顧及 Steam 年度回顧整合；第 606 款全破加入。",
+        "image": {
+          "src": "media/2026-12-23/video-history.webp",
+          "caption": "電玩人生編年史｜2026 年時間軸封面測試"
+        }
       },
       {
         "category": "archive",
         "name": "電玩紀錄管理工具",
         "status": "已交付",
-        "detail": "V1.1.1：新增紀錄、搜尋封面、轉 WebP、匯出更新，已成功導入舊資料。"
+        "detail": "V1.1.1：新增紀錄、搜尋封面、轉 WebP、匯出更新，已成功導入舊資料。",
+        "image": {
+          "src": "media/2026-12-23/video-manager.webp",
+          "caption": "電玩紀錄管理工具 V1.1.1"
+        }
       },
       {
         "category": "archive",
         "name": "桌遊歷年總覽",
         "status": "已完成階段成果",
-        "detail": "年度回顧、ID 清理及 2023、2024 回顧更新。"
+        "detail": "年度回顧、ID 清理及 2023、2024 回顧更新。",
+        "image": {
+          "src": "media/2026-12-23/boardgame-review.webp",
+          "caption": "歷年桌遊回顧開發畫面"
+        }
       },
       {
         "category": "archive",
         "name": "文服出遊 FUN 樂園",
         "status": "已交付",
-        "detail": "站長工具 V1.0.10，持續整理旅遊紀錄、遊記與照片。"
+        "detail": "站長工具 V1.0.10，持續整理旅遊紀錄、遊記與照片。",
+        "image": {
+          "src": "media/2026-12-23/travel-record.webp",
+          "caption": "文服出遊 FUN 樂園名人堂介面"
+        }
       },
       {
         "category": "archive",
         "name": "網球生涯網站",
         "status": "已完成階段成果",
-        "detail": "網站 V2 整合照片、數據及 2026 年關鍵事件的文字分析。"
+        "detail": "網站 V2 整合照片、數據及 2026 年關鍵事件的文字分析。",
+        "image": {
+          "src": "media/2026-12-23/tennis-history.webp",
+          "caption": "網球生涯網站收錄的球場實景"
+        }
       },
       {
         "category": "game",
         "name": "說文解圖與三境書院",
         "status": "進行中",
-        "detail": "第 33—35 篇：晏子使楚、汗不敢出、塞翁失馬；持續擴充排行榜及遊戲入口。"
+        "detail": "第 33—35 篇：晏子使楚、汗不敢出、塞翁失馬；持續擴充排行榜及遊戲入口。",
+        "image": {
+          "src": "media/2026-12-23/yanzi.webp",
+          "caption": "《晏子使楚》古文圖像素材"
+        }
       },
       {
         "category": "game",
         "name": "萬象豪傑傳",
         "status": "進行中",
-        "detail": "十二生肖 × 二十四節氣的演武動畫、五行武器、八卦防具與卡牌測試；構思跨遊戲成就。"
+        "detail": "十二生肖 × 二十四節氣的演武動畫、五行武器、八卦防具與卡牌測試；構思跨遊戲成就。",
+        "image": {
+          "src": "media/2026-12-23/tiger-card.webp",
+          "caption": "萬象豪傑傳｜猛虎硬爬山卡牌"
+        }
       },
       {
         "category": "tech",
         "name": "Webduino Smart 智慧插座",
         "status": "進行中",
-        "detail": "物聯網控制與舊板重啟，已成功取得 Device ID 並測試 RGB 三色燈。"
+        "detail": "物聯網控制與舊板重啟，已成功取得 Device ID 並測試 RGB 三色燈。",
+        "image": {
+          "src": "media/2026-12-23/webduino-board.webp",
+          "caption": "Webduino 開發板實作測試"
+        }
       },
       {
         "category": "tech",
         "name": "神奇杯杯",
         "status": "進行中",
-        "detail": "飲水量感測、校正、LED 顯示與蜂鳴提醒的原型開發。"
+        "detail": "飲水量感測、校正、LED 顯示與蜂鳴提醒的原型開發。",
+        "image": {
+          "src": "media/2026-12-23/cup-sensor.webp",
+          "caption": "神奇杯杯｜紅外線感測模組實作照片"
+        }
       },
       {
         "category": "service",
         "name": "115 年度青志獎",
         "status": "準備中",
-        "detail": "服務成果、照片、成員資料與申請文件整理。"
+        "detail": "服務成果、照片、成員資料與申請文件整理。",
+        "image": {
+          "src": "media/2026-12-23/education-service.webp",
+          "caption": "青志獎｜科文交融服務成果圖表"
+        }
       },
       {
         "category": "service",
         "name": "2027 旺宏閱讀科學找樂子",
         "status": "準備中",
-        "detail": "古文詩詞閱讀、圖像理解、學生遊戲創作與親子成果展。"
+        "detail": "古文詩詞閱讀、圖像理解、學生遊戲創作與親子成果展。",
+        "image": {
+          "src": "media/2026-12-23/reading-literature.webp",
+          "caption": "閱讀計畫相關作品｜《晏子使楚》圖像化閱讀"
+        }
       },
       {
         "category": "sport",
         "name": "運動生活紀錄",
         "status": "長期追蹤",
-        "detail": "使用 Garmin Venu 3 探索網球運動與生活數據的長期觀察。"
+        "detail": "使用 Garmin Venu 3 探索網球運動與生活數據的長期觀察。",
+        "image": {
+          "src": "media/2026-12-23/tennis-court.webp",
+          "caption": "網球運動生活｜既有球場照片"
+        }
       },
       {
         "category": "leisure",
         "name": "薩爾達傳說：時之笛",
         "status": "進行中",
-        "detail": "從幼年林克展開探索，已進入成年階段。"
+        "detail": "從幼年林克展開探索，已進入成年階段。",
+        "image": {
+          "src": "media/2026-12-23/zelda-checklist.webp",
+          "caption": "12/19 少年林克探索清單摘錄（歷史紀錄）"
+        }
       }
     ],
     "insights": [

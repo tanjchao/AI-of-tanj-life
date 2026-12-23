@@ -84,7 +84,8 @@ function renderFiltered(){
   }):[el("p","empty","這個主題本期沒有時間軸紀錄。")]);
   replace("projects",projects.length?projects.map(p=>{
     const status=el("span","status"+(/^已/.test(p.status)?" done":/準備|待/.test(p.status)?" plan":""),p.status);
-    return append(el("div","project"),append(el("div","project-top"),categoryTag(p.category),status),el("h3","",p.name),el("p","",p.detail));
+    const cover=gallery(p.image?[p.image]:[]);cover.classList.add("project-cover");
+    return append(el("div","project"),cover,append(el("div","project-top"),categoryTag(p.category),status),el("h3","",p.name),el("p","",p.detail));
   }):[el("p","empty","這個主題本期沒有專案進度。")]);
 }
 function renderReport(){

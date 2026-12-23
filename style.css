@@ -130,3 +130,14 @@ footer a{color:#9dccf0}
 @media(max-width:700px){.event-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.event-gallery.gallery-1{grid-template-columns:1fr}.event-photo img{height:clamp(120px,38vw,200px)}.gallery-1 .event-photo img{height:auto;max-height:300px}.event-photo figcaption{font-size:11px}.photo-dialog{padding:10px}}
 @media(max-width:390px){.event-gallery,.event-gallery.gallery-2{grid-template-columns:1fr}.event-photo img{height:auto;max-height:300px}}
 @media print{.photo-dialog,.photo-zoom{display:none!important}.event-gallery{break-inside:avoid}.event-photo figcaption{color:#172b35}}
+
+/* V1.3 — project cover cards */
+.projects{gap:18px}
+.project{display:flex;flex-direction:column;overflow:hidden}
+.project-cover.event-gallery{margin:0 0 15px;max-width:none;gap:0}
+.project-cover .event-photo-button{border-radius:8px;background:radial-gradient(ellipse at center,#1b3046,#0b1521 72%)}
+.project-cover.gallery-1 .event-photo img{height:auto;max-height:none;aspect-ratio:16/9;object-fit:contain;background:transparent}
+.project-cover .event-photo figcaption{color:#a8bfd4;padding:6px 2px 0;line-height:1.5}
+.project .project-top{margin-top:2px}
+@media(max-width:700px){.projects{gap:14px}.project-cover.event-gallery{margin-bottom:12px}}
+@media print{.project-cover .event-photo figcaption{color:#172b35}}
